@@ -1,0 +1,17 @@
+{
+  "exportedAt": "2026-05-04T00:00:00.000Z",
+  "users": [],
+  "slots": [],
+  "vehicles": [],
+  "bookings": [],
+  "payments": [],
+  "notifications": [
+    {
+      "title": "Restore template",
+      "message": "Use npm run seed for complete relational demo data, or restore a generated backup file.",
+      "severity": "INFO",
+      "audience": "ADMINS",
+      "readBy": []
+    }
+  ]
+}

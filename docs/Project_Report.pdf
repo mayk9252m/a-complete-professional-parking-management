@@ -1,0 +1,62 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 952 >>
+stream
+BT
+/F1 22 Tf
+72 730 Td
+(Smart Parking Management System) Tj
+/F1 12 Tf
+0 -34 Td
+(Project Report) Tj
+0 -28 Td
+(ParkPro is a MERN-based parking platform for commercial operations.) Tj
+0 -18 Td
+(It includes secure authentication, RBAC dashboards, slot allocation,) Tj
+0 -18 Td
+(vehicle entry and exit, QR and FASTag placeholders, billing, receipts,) Tj
+0 -18 Td
+(reports, alerts, CCTV placeholders, and backup and restore utilities.) Tj
+0 -34 Td
+(Architecture: React frontend, Node.js and Express REST API, MongoDB,) Tj
+0 -18 Td
+(Mongoose models, MVC controllers, middleware, routes, and services.) Tj
+0 -34 Td
+(Core Modules:) Tj
+0 -18 Td
+(- Login and role-based access control) Tj
+0 -18 Td
+(- Admin and staff dashboards) Tj
+0 -18 Td
+(- Parking slot management and empty/full detection) Tj
+0 -18 Td
+(- Vehicle search, entry, exit, billing, and receipt generation) Tj
+0 -18 Td
+(- Booking, reports, history, notifications, settings, backup and restore) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1314
+%%EOF

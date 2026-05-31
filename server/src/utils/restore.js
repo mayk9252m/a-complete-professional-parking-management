@@ -1,0 +1,24 @@
+import fs from "node:fs/promises";
+import dotenv from "dotenv";
+import mongoose from "mongoose";
+import { connectDB } from "../config/db.js";
+import Booking from "../models/Booking.js";
+import Notification from "../models/Notification.js";
+import ParkingSlot from "../models/ParkingSlot.js";
+import Payment from "../models/Payment.js";
+import User from "../models/User.js";
+import Vehicle from "../models/Vehicle.js";
+
+dotenv.config();
+const file = process.argv[2] || "server/data/sample-backup.json";
+await connectDB();
+const backup = JSON.parse(await fs.readFile(file, "utf8"));
+await Promise.all([User.deleteMany(), ParkingSlot.deleteMany(), Vehicle.deleteMany(), Booking.deleteMany(), Payment.deleteMany(), Notification.deleteMany()]);
+await User.insertMany(backup.users || []);
+await ParkingSlot.insertMany(backup.slots || []);
+await Vehicle.insertMany(backup.vehicles || []);
+await Booking.insertMany(backup.bookings || []);
+await Payment.insertMany(backup.payments || []);
+await Notification.insertMany(backup.notifications || []);
+console.log(`Restored database from ${file}`);
+await mongoose.disconnect();

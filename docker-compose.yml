@@ -1,0 +1,12 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: parkpro-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - parkpro-mongo-data:/data/db
+
+volumes:
+  parkpro-mongo-data:

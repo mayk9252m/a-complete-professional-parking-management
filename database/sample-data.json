@@ -1,0 +1,10 @@
+{
+  "demoUsers": [
+    { "role": "SUPER_ADMIN", "email": "superadmin@parkpro.com", "password": "Admin@123" },
+    { "role": "STAFF", "email": "staff@parkpro.com", "password": "Staff@123" },
+    { "role": "USER", "email": "user@parkpro.com", "password": "User@123" }
+  ],
+  "slotLevels": ["B1", "B2", "P1"],
+  "vehicleTypes": ["CAR", "BIKE", "EV", "VIP", "ACCESSIBLE"],
+  "paymentMethods": ["CASH", "CARD", "UPI", "FASTAG", "WALLET"]
+}
